@@ -9,7 +9,7 @@ def is_prime(number):
 
     return True
 def main():
-    assert is_prime(676767) == True , "sixSEVENsixSEVENsixSEVEN IS NOT A PRIME NUMBER DAHH"
+    #assert is_prime(676767) == True , "sixSEVENsixSEVENsixSEVEN IS NOT A PRIME NUMBER DAHH"
     num = int(input("enter a number:"))
     if is_prime(num):
         print(f"{num}, is a prime number")
